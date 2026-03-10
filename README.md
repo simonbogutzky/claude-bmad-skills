@@ -2,7 +2,7 @@
 
 Two Claude Code skills generated from BMAD's Quick Flow workflows using the Skill Creator. They replicate the Quick Spec and Quick Dev workflows in a self-contained, token-efficient format — no BMAD installation required to run them.
 
-For background on how these were built and benchmarked, see the Medium article: [The Same Feature, Three Ways](#) _(link coming soon)_
+For background on how these were built and benchmarked, see the Medium article: [The Same Feature, Three Ways](https://medium.com/@simonbogutzky/the-same-feature-three-ways-what-35-9k-b2c3b7a0a912)
 
 ---
 
